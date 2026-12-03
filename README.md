@@ -2,7 +2,7 @@
 
 ## What it is
 
-The USB Printer History & Usage Agent is a conversational AI assistant. It lets IT staff, asset managers and leadership find and analyze printers connected directly to workstations by USB, using plain-English questions. Nobody has to write queries, build reports or search through endpoint consoles. A user asks something like *"Which sites still have USB printers connected?"* and gets an answer back in seconds, with the supporting data.
+The USB Printer History & Usage Agent is a conversational AI assistant. It lets IT staff, asset managers and leadership find and analyze printers connected directly to workstations by USB, using plain-English questions. Nobody has to write queries, build reports or search through endpoint consoles. A user asks something like *"Which facilities still have USB printers connected?"* and gets an answer back in seconds, with the supporting data.
 
 ## The problem it solves
 
