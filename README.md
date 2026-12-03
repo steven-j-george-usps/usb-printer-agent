@@ -2,11 +2,11 @@
 
 ## What it is
 
-The USB Printer History & Usage Agent is a conversational AI assistant. It lets IT staff, asset managers and leadership find and analyze printers connected directly to workstations by USB, using plain-English questions. Nobody has to write queries, build reports or search through endpoint consoles. A user asks something like *"Which facilities still have USB printers connected?"* and gets an answer back in seconds, with the supporting data.
+The USB Printer History & Usage Agent is a conversational AI assistant. It lets IT staff, asset managers and leadership find and analyze printers connected directly to workstations by USB, using plain-English questions. Nobody has to write queries, build reports or search through endpoint consoles. A user asks something like *"How many facilities still have USB printers connected?"* and gets an answer back in seconds, with the supporting data.
 
 ## The problem it solves
 
-Networked printers are easy to track because they have IP addresses, show up in print servers and are usually in the CMDB. USB printers are hard to see:
+Networked printers are easy to track because they have IP addresses, show up in print servers and are usually in the SEAM. USB printers are hard to see:
 
 - They're attached to individual workstations, so they don't appear in network scans or print server logs.
 - They're often bought locally, moved between desks, or left connected after they're no longer needed.
@@ -39,14 +39,14 @@ The result is a single curated history table of USB printer connections over tim
 
 | Need | Example question |
 |---|---|
-| Find printers | "Show all USB printers connected at the Dallas site." |
-| Locate a device | "Which workstation is the HP LaserJet M404 serial XYZ connected to?" |
+| Find printers | "Show all USB printers connected at the Los Angeles P&DC." |
+| Locate a device | "Which facility is printer serial XYZ located?" |
 | Usage | "Which USB printers haven't been used in the last 90 days?" |
-| History | "Where has this printer been connected over the past year?" |
+| History | "Where has this printer been connected over the 90 days?" |
 | Inventory | "How many USB printers do we have by model and organization?" |
 | Lifecycle | "List USB printers older than 5 years or on unsupported drivers." |
 | Consolidation | "Which sites have more than 10 USB printers that could move to a network printer?" |
-| Compliance | "Which USB printers aren't recorded in the CMDB?" |
+| Compliance | "Which USB printers aren't recorded in SEAM?" |
 
 ## Benefits
 
